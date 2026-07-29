@@ -1,0 +1,5 @@
+# File hasil compile
+*.exe
+
+# Folder konfigurasi VS Code
+.vscode/
