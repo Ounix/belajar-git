@@ -2,6 +2,8 @@
 using namespace std;
 
 int main() {
-    cout << "Hello World";
+    cout << "Hello World!" << endl;
+    cout << "Belajar Git bersama ChatGPT." << endl;
+
     return 0;
 }
