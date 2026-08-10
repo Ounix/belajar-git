@@ -5,6 +5,7 @@ int main() {
     cout << "Hello World!" << endl;
     cout << "Belajar Git bersama ChatGPT." << endl;
     cout << "Ini fitur dari branch feature-luas." << endl;
+    cout << "Perubahan langsung di main." << endl;
 
     return 0;
 }
